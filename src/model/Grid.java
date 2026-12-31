@@ -377,7 +377,6 @@ public class Grid {
             if (type == BoardType.TIDSHOPP ||
                 type == BoardType.NARCISSUS ||
                 type == BoardType.ADDITIVAMETODER){
-                System.out.println("hejsan");
                 return false;
             }
 
@@ -402,7 +401,6 @@ public class Grid {
      */
     private void flipDirection(int row, int col, int dr, int dc) {
         if (!checkDirections(row, col, dr, dc)){
-            System.out.println("hejhej");
             return;
         }
 
